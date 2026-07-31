@@ -34,8 +34,10 @@ console.log(
 "Total de unidades: " + (estante.livro1.estoque + estante.livro2.estoque),
 );
 
-
 console.log("Valor em estoque do livro 1: R$ " + estante.livro1.preco * estante.livro1.estoque, );
+console.log("Valor em estoque do livro 2: R$ " + estante.livro2.preco * estante.livro2.estoque, );
+console.log("Valor em estoque do livro 3: R$ " + estante.livro3.preco * estante.livro3.estoque, );
+
 
 console.log("");
 console.log("===================================");
